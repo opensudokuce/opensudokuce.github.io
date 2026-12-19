@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Sudoku: Community Edition</title>
+  <meta name="description" content="Free and open-source Sudoku game for Android and iOS, without ads.">
+  <meta property="og:title" content="Open Sudoku: Community Edition">
+  <meta property="og:description" content="Free and open-source Sudoku game for Android and iOS, without ads.">
+  <meta property="og:url" content="https://opensudokuce.github.io/">
+  <meta property="og:image" content="https://opensudokuce.github.io/img/icon-512.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+  <link rel="apple-touch-icon" href="img/icon-180.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="img/icon-256.png" alt="" width="80" height="80">
+    <div>
+      <h1>Open Sudoku</h1>
+      <p>Community Edition: a free, open-source Sudoku game without ads</p>
+    </div>
+  </header>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="./#puzzles">Puzzles</a></li>
+      <li><a href="https://github.com/opensudokuce/opensudoku">Source code</a></li>
+      <li><a href="privacy/">Privacy policy</a></li>
+    </ul>
+  </nav>
+  <main>
+    <p>
+      Open Sudoku comes with 90 puzzles in 3 difficulty levels. You can also import puzzles from a file,
+      enter your own, or generate new ones on this page.
+    </p>
+    <ul>
+      <li>Hints that explain the next step, from simple moves to advanced strategies</li>
+      <li>Primary and secondary pencil marks, cell coloring and undo</li>
+      <li>Several ways to enter numbers: keypad, pop-up or a physical keyboard</li>
+      <li>Light and dark themes, and an editor for your own</li>
+      <li>Import and export of puzzles, including your progress</li>
+      <li>No ads, no accounts and no tracking</li>
+    </ul>
+
+    <h2 id="download">Download</h2>
+    <p class="note">
+      The Community Edition has not been released yet. Links to the app stores will appear here
+      when it is available. Until then you can follow the work on <a href="https://github.com/opensudokuce/opensudoku">GitHub</a>.
+    </p>
+    <p>It will need Android 8.0 or newer, or an iPhone or iPad with iOS 16 or newer.</p>
+
+    <h2 id="moving">Moving from the earlier Open Sudoku app</h2>
+    <p>
+      The Community Edition is a separate app, so it starts without your puzzles. Bring them over with a file:
+    </p>
+    <ol>
+      <li>In the earlier app, open the list of folders and choose <b>Export all folders</b> from the menu.</li>
+      <li>Save the file on your device.</li>
+      <li>In the Community Edition, open <b>Browse Puzzles</b>, choose <b>Import</b>, then <b>From File</b>, and pick that file.</li>
+    </ol>
+    <p>
+      Your puzzles, progress and undo history come along. Settings do not, so set those again in the new app.
+      Keep the earlier app until you have checked that everything is there.
+    </p>
+
+    <h2 id="puzzles">Puzzles</h2>
+    <p>Download a file and open it with Open Sudoku, or pick it with <b>Import</b> in the app.</p>
+    <div class="scroll">
+      <table>
+        <caption>100 puzzles in each file</caption>
+        <tbody>
+          <tr><th scope="row">Basic</th><td><a href="puzzles/easy.opensudoku" download aria-label="Basic: Easy">Easy</a></td><td><a href="puzzles/medium.opensudoku" download aria-label="Basic: Medium">Medium</a></td><td><a href="puzzles/hard.opensudoku" download aria-label="Basic: Hard">Hard</a></td><td><a href="puzzles/very_hard.opensudoku" download aria-label="Basic: Very hard">Very hard</a></td></tr>
+          <tr><th scope="row">GNOME Sudoku, set 1</th><td><a href="puzzles/gs1_easy.opensudoku" download aria-label="GNOME Sudoku, set 1: Easy">Easy</a></td><td><a href="puzzles/gs1_medium.opensudoku" download aria-label="GNOME Sudoku, set 1: Medium">Medium</a></td><td><a href="puzzles/gs1_hard.opensudoku" download aria-label="GNOME Sudoku, set 1: Hard">Hard</a></td><td><a href="puzzles/gs1_very_hard.opensudoku" download aria-label="GNOME Sudoku, set 1: Very hard">Very hard</a></td></tr>
+          <tr><th scope="row">GNOME Sudoku, set 2</th><td><a href="puzzles/gs2_easy.opensudoku" download aria-label="GNOME Sudoku, set 2: Easy">Easy</a></td><td><a href="puzzles/gs2_medium.opensudoku" download aria-label="GNOME Sudoku, set 2: Medium">Medium</a></td><td><a href="puzzles/gs2_hard.opensudoku" download aria-label="GNOME Sudoku, set 2: Hard">Hard</a></td><td><a href="puzzles/gs2_very_hard.opensudoku" download aria-label="GNOME Sudoku, set 2: Very hard">Very hard</a></td></tr>
+          <tr><th scope="row">GNOME Sudoku, set 3</th><td><a href="puzzles/gs3_easy.opensudoku" download aria-label="GNOME Sudoku, set 3: Easy">Easy</a></td><td><a href="puzzles/gs3_medium.opensudoku" download aria-label="GNOME Sudoku, set 3: Medium">Medium</a></td><td><a href="puzzles/gs3_hard.opensudoku" download aria-label="GNOME Sudoku, set 3: Hard">Hard</a></td><td><a href="puzzles/gs3_very_hard.opensudoku" download aria-label="GNOME Sudoku, set 3: Very hard">Very hard</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="scroll">
+      <table>
+        <caption>1,000 puzzles in each file, made with <a href="https://qqwing.com/">QQWing</a></caption>
+        <tbody>
+          <tr><th scope="row">QQWing</th><td><a href="puzzles/qqwing_simple.sdm" download aria-label="QQWing: Simple">Simple</a></td><td><a href="puzzles/qqwing_easy.sdm" download aria-label="QQWing: Easy">Easy</a></td><td><a href="puzzles/qqwing_intermediate.sdm" download aria-label="QQWing: Intermediate">Intermediate</a></td><td><a href="puzzles/qqwing_expert.sdm" download aria-label="QQWing: Expert">Expert</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="generator-title">Generate new puzzles</h3>
+    <p>The puzzles are made in your browser; nothing is sent anywhere. Harder levels and larger numbers take longer.</p>
+    <form id="generator" aria-labelledby="generator-title">
+      <fieldset>
+        <legend>Difficulty</legend>
+        <label><input type="radio" name="level" value="easy" checked> Easy</label>
+        <label><input type="radio" name="level" value="medium"> Medium</label>
+        <label><input type="radio" name="level" value="hard"> Hard</label>
+        <label><input type="radio" name="level" value="veryhard"> Very hard</label>
+      </fieldset>
+      <label for="amount">Number of puzzles: <output id="amount-shown" for="amount">20</output></label><br>
+      <input type="range" id="amount" min="10" max="100" step="10" value="20"><br>
+      <button type="submit">Generate</button>
+      <progress id="progress" aria-label="Generated puzzles" value="0" hidden></progress>
+      <p id="status" role="status"></p>
+    </form>
+
+    <h3>More puzzles elsewhere</h3>
+    <ul>
+      <li><a href="https://www.sudocue.net/download.php">SudoCue</a>: collections by Ruud van der Werf</li>
+      <li><a href="https://github.com/grantm/sudoku-exchange-puzzle-bank">Sudoku Exchange Puzzle Bank</a>: a large bank of rated puzzles</li>
+    </ul>
+
+    <h2 id="help">Help and contact</h2>
+    <p>
+      Found a problem or have an idea? Open an <a href="https://github.com/opensudokuce/opensudoku/issues">issue on GitHub</a>
+      or write to <a href="mailto:opensudoku2@gmail.com">opensudoku2@gmail.com</a>.
+    </p>
+
+    <h2 id="history">History and authors</h2>
+    <p>
+      The Community Edition continues <a href="https://gitlab.com/opensudoku/opensudoku">Open Sudoku</a> as a separate
+      project. <a href="https://github.com/romario333">Roman Mašek</a> created the game, with contributions from
+      Vit Hnilica, Martin Sobola, Martin Helff and Diego Pierotto.
+      <a href="https://ogarcia.me/">Óscar García Amor</a> maintained it for many years and made the original website.
+      <a href="https://github.com/buliasz">Bart Uliasz</a> has been its author since version 4.
+    </p>
+    <p>
+      Main contributors: <a href="https://gitlab.com/RainerPopella">Rainer Popella</a>,
+      <a href="https://gitlab.com/nikclayton">Nik Clayton</a> and <a href="https://github.com/spimanov">Sergey Pimanov</a>.
+      See also the <a href="https://github.com/opensudokuce/opensudoku/graphs/contributors">full list</a>.
+    </p>
+  </main>
+  <footer>
+    Open Sudoku: Community Edition is published by Bart Uliasz.
+    The app and this website are free software under the
+    <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL, version 3</a>
+    (<a href="https://github.com/opensudokuce/opensudokuce.github.io">website source</a>).
+  </footer>
+  <script src="js/generator.js"></script>
+</body>
+</html>
